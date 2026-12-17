@@ -1,24 +1,26 @@
-my_string = "alpha"
+"""Demonstrate basic string operations in Python."""
+
+MY_STRING = "alpha"
 
 '''multiline_string = """bravo
 charlie"""
-print(my_string)
+print(MY_STRING)
 print(multiline_string)
 '''
 
-'''print(my_string[0])
-print(my_string[3])
+'''print(MY_STRING[0])
+print(MY_STRING[3])
 '''
 
-'''print(my_string[0:3])
-print(my_string[:2])
-print(my_string[2:])
-print(my_string)
+'''print(MY_STRING[0:3])
+print(MY_STRING[:2])
+print(MY_STRING[2:])
+print(MY_STRING)
 '''
 
-'''for char in my_string:
+'''for char in MY_STRING:
     print(char)
 '''
 
-print("pha" in my_string)
-print("z" not in my_string)
+print("pha" in MY_STRING)
+print("z" not in MY_STRING)
